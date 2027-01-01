@@ -2,6 +2,10 @@
   "name": "dsh-anime-model-avatars",
   "version": "1.0.0",
   "private": false,
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
   "description": "Anime character avatars and per-provider thinking styles for the DSH model picker.",
   "type": "module",
   "exports": {
