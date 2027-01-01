@@ -33,7 +33,9 @@ A side-by-side sheet of the four thinking styles (Kimi, GLM, Qwen, MiniMax from 
 
 ## Install
 
-Install straight from GitHub. In DSH, set the install target to:
+Published on npm as [`dsh-anime-model-avatars`](https://www.npmjs.com/package/dsh-anime-model-avatars). In DSH, set the install target to `dsh-anime-model-avatars` (or pin `dsh-anime-model-avatars@1.0.0`), or search for the package name in the plugin market.
+
+You can also install straight from GitHub. Set the install target to:
 
 ```
 git+https://github.com/chinokoyuki/dsh-anime-model-avatars.git

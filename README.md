@@ -33,7 +33,9 @@ DeepSeek 一行只加头像、思考提示保持官方样式：官方那套鲸�
 
 ## 安装
 
-直接从 GitHub 安装。在 DSH 里把安装目标设为：
+已发布到 npm：[`dsh-anime-model-avatars`](https://www.npmjs.com/package/dsh-anime-model-avatars)。在 DSH 里把安装目标设为 `dsh-anime-model-avatars`（或固定版本 `dsh-anime-model-avatars@1.0.0`），也可以在插件市场里搜索包名。
+
+也可以直接从 GitHub 安装，安装目标设为：
 
 ```
 git+https://github.com/chinokoyuki/dsh-anime-model-avatars.git
